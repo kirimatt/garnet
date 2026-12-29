@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798574077916,
+  "lastUpdate": 1798574096477,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -779621,120 +779621,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "168653085+johnkaram02@users.noreply.github.com",
-            "name": "John Karam",
-            "username": "johnkaram02"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "de481d1a459ca6cfeb54f35b362e614319ed1ce9",
-          "message": "Honor exclusive infinite bounds in sorted set score ranges (#2309)\n\nScore range commands such as ZCOUNT, ZRANGEBYSCORE, ZRANGE BYSCORE and\nZREMRANGEBYSCORE treated \"(+inf\" and \"(-inf\" as inclusive bounds, so\nmembers with an infinite score matched an exclusive infinite bound.\n\nRedis keeps the exclusive flag for infinite bounds, so \"(-inf\" excludes\nmembers scored -inf and \"(+inf\" excludes members scored +inf. Keep the\nexclusive flag when the parsed bound is infinite to match that behavior.\n\nCo-authored-by: Vasileios Zois <96085550+vazois@users.noreply.github.com>",
-          "timestamp": "2026-11-30T16:54:32-08:00",
-          "tree_id": "07d967ec578e12963d0b59fa2a27d215faf6d118",
-          "url": "https://github.com/microsoft/garnet/commit/de481d1a459ca6cfeb54f35b362e614319ed1ce9"
-        },
-        "date": 1796087120498,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: AOF)",
-            "value": 9084.101967444787,
-            "unit": "ns",
-            "range": "± 80.74208966161578"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: AOF)",
-            "value": 18443.936592251648,
-            "unit": "ns",
-            "range": "± 713.1840652776995"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: AOF)",
-            "value": 7094.676260375976,
-            "unit": "ns",
-            "range": "± 127.26625483065227"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: AOF)",
-            "value": 15959.125015563965,
-            "unit": "ns",
-            "range": "± 1090.3341934160244"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: AOF)",
-            "value": 70832.0166813777,
-            "unit": "ns",
-            "range": "± 1130.9981850758718"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: DSV)",
-            "value": 6650.842226664226,
-            "unit": "ns",
-            "range": "± 32.929007610778264"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: DSV)",
-            "value": 7700.859289689498,
-            "unit": "ns",
-            "range": "± 83.2337165012298"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: DSV)",
-            "value": 7306.210180959394,
-            "unit": "ns",
-            "range": "± 330.65811521704643"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: DSV)",
-            "value": 7342.717342376709,
-            "unit": "ns",
-            "range": "± 29.51172603459075"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: DSV)",
-            "value": 55988.84388680293,
-            "unit": "ns",
-            "range": "± 1611.6593167251517"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: None)",
-            "value": 9292.005618504116,
-            "unit": "ns",
-            "range": "± 206.79547756293857"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: None)",
-            "value": 10971.516530036926,
-            "unit": "ns",
-            "range": "± 489.39666513105084"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: None)",
-            "value": 7228.3782993861605,
-            "unit": "ns",
-            "range": "± 233.1594660420065"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: None)",
-            "value": 8466.83229192098,
-            "unit": "ns",
-            "range": "± 103.95191128232511"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: None)",
-            "value": 62202.190072866586,
-            "unit": "ns",
-            "range": "± 1548.5480085957456"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "kmontrose@microsoft.com",
             "name": "kevin-montrose",
             "username": "kevin-montrose"
@@ -785315,6 +785201,120 @@ window.BENCHMARK_DATA = {
             "value": 95625.29674479166,
             "unit": "ns",
             "range": "± 1327.4324982519904"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "77463982+AdelFetner@users.noreply.github.com",
+            "name": "Adel Fetner",
+            "username": "AdelFetner"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "08771ec18904e29a9083985ea880156557f8fa24",
+          "message": "[Cluster] Fix FAILOVER without TO blocking later failovers (#2531)\n\n* [Cluster] Fix FAILOVER without TO blocking later failovers\n\nFAILOVER without a target builds its client list from the local replicas, but the list was used only for more than one entry.\nWith one replica or none, FailoverSession parsed an empty address and threw while the failover lock was held, so the connection\nclosed and the node refused every failover until a restart.\n\nUse the list for any number of replicas, return an error when there is no replica, validate every explicit target including port -1,\nand release the lock when the session cannot be created.\n\n* [Cluster] Reject an empty FAILOVER TO target\n\n---------\n\nCo-authored-by: Vasileios Zois <96085550+vazois@users.noreply.github.com>",
+          "timestamp": "2026-12-29T11:46:15-08:00",
+          "tree_id": "ab132c947b772b4e6a621bd67a61387b3cc05172",
+          "url": "https://github.com/microsoft/garnet/commit/08771ec18904e29a9083985ea880156557f8fa24"
+        },
+        "date": 1798574076634,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: AOF)",
+            "value": 19191.401436941964,
+            "unit": "ns",
+            "range": "± 94.86471751495402"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: AOF)",
+            "value": 31802.822512113133,
+            "unit": "ns",
+            "range": "± 69.45254990451976"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: AOF)",
+            "value": 12750.675249226888,
+            "unit": "ns",
+            "range": "± 67.69196784727195"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: AOF)",
+            "value": 24041.531786092124,
+            "unit": "ns",
+            "range": "± 162.46110223986787"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: AOF)",
+            "value": 125218.95178222656,
+            "unit": "ns",
+            "range": "± 1719.8340594193787"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: DSV)",
+            "value": 14184.07224382673,
+            "unit": "ns",
+            "range": "± 81.5016823383392"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: DSV)",
+            "value": 13239.178849283855,
+            "unit": "ns",
+            "range": "± 117.82172564209436"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: DSV)",
+            "value": 11612.793287004743,
+            "unit": "ns",
+            "range": "± 39.16622479598578"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: DSV)",
+            "value": 12065.861260047326,
+            "unit": "ns",
+            "range": "± 76.06672111793857"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: DSV)",
+            "value": 98765.68020629883,
+            "unit": "ns",
+            "range": "± 180.56060607258874"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: None)",
+            "value": 18090.623589651925,
+            "unit": "ns",
+            "range": "± 44.5940626738837"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: None)",
+            "value": 19219.580216627855,
+            "unit": "ns",
+            "range": "± 123.67130194645625"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: None)",
+            "value": 13235.828454589844,
+            "unit": "ns",
+            "range": "± 88.04620307665851"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: None)",
+            "value": 14185.628805541992,
+            "unit": "ns",
+            "range": "± 86.6506657594996"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: None)",
+            "value": 109140.076171875,
+            "unit": "ns",
+            "range": "± 149.92675646704635"
           }
         ]
       }
