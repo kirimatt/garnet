@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798569571289,
+  "lastUpdate": 1798569581630,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -777219,54 +777219,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "kmontrose@microsoft.com",
-            "name": "kevin-montrose",
-            "username": "kevin-montrose"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "3ce6848433583e84189ed6d12ee5ecdead42cce8",
-          "message": "Various Lua validation fixes (#2446)\n\n* prevent overflows in LuaAllocateBytes\n\n* validate length bounds for c format strings in struct.unpack",
-          "timestamp": "2026-11-30T13:49:57-05:00",
-          "tree_id": "3919281924c675cacb3cb3b962de6b1186d018b0",
-          "url": "https://github.com/microsoft/garnet/commit/3ce6848433583e84189ed6d12ee5ecdead42cce8"
-        },
-        "date": 1796064830055,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Cluster.ClusterMigrate.Get(Params: None)",
-            "value": 14106.927360026042,
-            "unit": "ns",
-            "range": "± 242.74210205170928"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterMigrate.Set(Params: None)",
-            "value": 14242.762263706752,
-            "unit": "ns",
-            "range": "± 206.0825155810183"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterMigrate.MGet(Params: None)",
-            "value": 11435.452165730794,
-            "unit": "ns",
-            "range": "± 127.1451000610181"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterMigrate.MSet(Params: None)",
-            "value": 12802.64024399266,
-            "unit": "ns",
-            "range": "± 405.8943600813941"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "168653085+johnkaram02@users.noreply.github.com",
             "name": "John Karam",
             "username": "johnkaram02"
@@ -779613,6 +779565,54 @@ window.BENCHMARK_DATA = {
             "value": 12032.229941813152,
             "unit": "ns",
             "range": "± 180.64851360195735"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "137208167+GNevez@users.noreply.github.com",
+            "name": "Guilherme Neves",
+            "username": "GNevez"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "03f94bf6c44d4743ae54a0deb510d6672013fbf1",
+          "message": "Fix HEXPIRE/ZEXPIRE removing items when the expire condition is not met (#2505)\n\nCo-authored-by: Vasileios Zois <96085550+vazois@users.noreply.github.com>",
+          "timestamp": "2026-12-29T10:34:28-08:00",
+          "tree_id": "e13d2ada262c8bcdd45a92a80f24375782517489",
+          "url": "https://github.com/microsoft/garnet/commit/03f94bf6c44d4743ae54a0deb510d6672013fbf1"
+        },
+        "date": 1798569503886,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Cluster.ClusterMigrate.Get(Params: None)",
+            "value": 21334.028113731973,
+            "unit": "ns",
+            "range": "± 63.17412970671018"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterMigrate.Set(Params: None)",
+            "value": 23589.2313646589,
+            "unit": "ns",
+            "range": "± 56.47236500643584"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterMigrate.MGet(Params: None)",
+            "value": 18050.845957438152,
+            "unit": "ns",
+            "range": "± 75.42985024573966"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterMigrate.MSet(Params: None)",
+            "value": 20066.80836369441,
+            "unit": "ns",
+            "range": "± 14.321006214182159"
           }
         ]
       }
