@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798573800809,
+  "lastUpdate": 1798573813548,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -785323,36 +785323,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "kmontrose@microsoft.com",
-            "name": "kevin-montrose",
-            "username": "kevin-montrose"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "3ce6848433583e84189ed6d12ee5ecdead42cce8",
-          "message": "Various Lua validation fixes (#2446)\n\n* prevent overflows in LuaAllocateBytes\n\n* validate length bounds for c format strings in struct.unpack",
-          "timestamp": "2026-11-30T13:49:57-05:00",
-          "tree_id": "3919281924c675cacb3cb3b962de6b1186d018b0",
-          "url": "https://github.com/microsoft/garnet/commit/3ce6848433583e84189ed6d12ee5ecdead42cce8"
-        },
-        "date": 1796064840584,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Network.BasicOperations.InlinePing(Params: None)",
-            "value": 88.83623242378235,
-            "unit": "ns",
-            "range": "± 0.924502569716149"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "168653085+johnkaram02@users.noreply.github.com",
             "name": "John Karam",
             "username": "johnkaram02"
@@ -786817,6 +786787,36 @@ window.BENCHMARK_DATA = {
             "value": 67.63373057047527,
             "unit": "ns",
             "range": "± 0.5262819794127928"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "77463982+AdelFetner@users.noreply.github.com",
+            "name": "Adel Fetner",
+            "username": "AdelFetner"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "08771ec18904e29a9083985ea880156557f8fa24",
+          "message": "[Cluster] Fix FAILOVER without TO blocking later failovers (#2531)\n\n* [Cluster] Fix FAILOVER without TO blocking later failovers\n\nFAILOVER without a target builds its client list from the local replicas, but the list was used only for more than one entry.\nWith one replica or none, FailoverSession parsed an empty address and threw while the failover lock was held, so the connection\nclosed and the node refused every failover until a restart.\n\nUse the list for any number of replicas, return an error when there is no replica, validate every explicit target including port -1,\nand release the lock when the session cannot be created.\n\n* [Cluster] Reject an empty FAILOVER TO target\n\n---------\n\nCo-authored-by: Vasileios Zois <96085550+vazois@users.noreply.github.com>",
+          "timestamp": "2026-12-29T11:46:15-08:00",
+          "tree_id": "ab132c947b772b4e6a621bd67a61387b3cc05172",
+          "url": "https://github.com/microsoft/garnet/commit/08771ec18904e29a9083985ea880156557f8fa24"
+        },
+        "date": 1798573796869,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Network.BasicOperations.InlinePing(Params: None)",
+            "value": 87.28997792516437,
+            "unit": "ns",
+            "range": "± 0.5088560644531005"
           }
         ]
       }
